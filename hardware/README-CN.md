@@ -5,7 +5,7 @@
 | 产品系列 | 处理器 | 产品形态 | 仓库资料 |
 | --- | --- | --- | --- |
 | reCamera 2002 / 2002w | SG2002 | 标准版、HQ PoE、Gimbal | [产品形态、板卡源文件、原理图和机械文件](recamera-2002/) |
-| reCamera Pro | RV1126B | 2GB / 4GB 配置 | [硬件规格和官方图片](recamera-pro/) |
+| reCamera Pro | RV1126B | 2GB / 4GB 配置 | [硬件规格、官方图片和尺寸图纸](recamera-pro/) |
 
 reCamera 2002 系列先按可购买的产品形态展示，再按共用的可互换核心板、传感器板和
 底板组织。reCamera Pro 按集成式产品记录，因为本仓库当前没有已批准可公开的 Pro
