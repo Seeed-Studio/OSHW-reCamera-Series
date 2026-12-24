@@ -39,6 +39,7 @@ B 系列底板。
 | 底板 | B201 垂直 USB-C | 参考/原型设计 | [base/b201-vertical-usb-c](base/b201-vertical-usb-c/) |
 | 底板 | B301 PoE | 参考设计；需与商用版本核对 | [base/b301-poe](base/b301-poe/) |
 | 底板 | B401 CAN | 云台 CAN 底板；源文件沿用早期 B4 命名 | [base/b401-can](base/b401-can/) |
+| 底板 | WiFi HaLow（202004574 / 202004575） | 参考/原型设计；尚未分配 B 系列编号 | [base/halow](base/halow/) |
 
 SG2002 驱动层传感器快照见 [SENSOR_COMPATIBILITY-CN.md](SENSOR_COMPATIBILITY-CN.md)。
 存在驱动不代表一定有可购买模块，也不代表一定与 reCamera 板对板接口电气兼容。

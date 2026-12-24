@@ -42,6 +42,8 @@ storefront and present the product, supplied hardware, and physical dimensions.
 | --- | --- |
 | ![reCamera Pro product and accessories](images/product-kit.png) | ![reCamera Pro physical dimensions](images/product-dimensions.png) |
 
+Official dimension drawing (PDF): [reCamera Pro dimension drawing](static/reCamera_Pro_dimension_drawing.pdf)
+
 ### Interface overview
 
 ![reCamera Pro hardware interface](images/hardware-interface.png)

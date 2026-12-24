@@ -39,6 +39,7 @@ These are three product forms within the same SG2002-based reCamera 2002 family.
 | Base | B201 vertical USB-C | Reference/prototype design | [base/b201-vertical-usb-c](base/b201-vertical-usb-c/) |
 | Base | B301 PoE | Reference design; verify against commercial revision | [base/b301-poe](base/b301-poe/) |
 | Base | B401 CAN | Gimbal CAN base; source files use earlier B4 naming | [base/b401-can](base/b401-can/) |
+| Base | WiFi HaLow (202004574 / 202004575) | Reference/prototype design; B-series code not yet assigned | [base/halow](base/halow/) |
 
 See [SENSOR_COMPATIBILITY.md](SENSOR_COMPATIBILITY.md) for the SG2002
 driver-level sensor snapshot. Driver presence does not guarantee a purchasable

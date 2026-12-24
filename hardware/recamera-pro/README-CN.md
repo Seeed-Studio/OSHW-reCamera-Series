@@ -40,6 +40,8 @@ reCamera 2002 三板模块化结构，将传感、音频、网络、供电和扩
 | --- | --- |
 | ![reCamera Pro 产品与配件](images/product-kit.png) | ![reCamera Pro 外形尺寸](images/product-dimensions.png) |
 
+官方尺寸图纸（PDF）：[reCamera Pro 尺寸图纸](static/reCamera_Pro_dimension_drawing.pdf)
+
 ### 接口总览
 
 ![reCamera Pro 硬件接口](images/hardware-interface.png)
